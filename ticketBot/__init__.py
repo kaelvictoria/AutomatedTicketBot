@@ -5,6 +5,9 @@ from datetime import datetime
 import schedule
 import yaml
 
+#TODO: yml setup
+#TODO: config reader function
+
 with open('config.yml') as c:
     config = yaml.load(c)['Config']
 
